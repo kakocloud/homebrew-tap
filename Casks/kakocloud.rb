@@ -1,15 +1,15 @@
 cask "kakocloud" do
-  version "0.1.19"
-  sha256 "9623302af0df592df04e6840f1b785803b31e1e4256b7bc09d985309b0960fb3"
+  version "0.1.20"
+  sha256 "f5442360eeba6625fb7331159b872b2ef4400c3858bb42e9f80fea60c2e3b795"
 
-  url "https://updates.kakox.net/releases/macos/0.1.19/9623302af0df592df04e6840f1b785803b31e1e4256b7bc09d985309b0960fb3/kako-desktop-macos-arm64-0.1.19.tar.gz"
+  url "https://updates.kakox.net/releases/macos/0.1.20/f5442360eeba6625fb7331159b872b2ef4400c3858bb42e9f80fea60c2e3b795/KakoCloud-macos-arm64-0.1.20.dmg"
   name "KakoCloud"
   desc "KakoCloud desktop proxy client"
   homepage "https://kakocloud.pro"
 
   depends_on arch: :arm64
 
-  app "kako_desktop.app", target: "KakoCloud.app"
+  app "KakoCloud.app"
 
   zap trash: [
     "~/Library/Application Support/Kako",
