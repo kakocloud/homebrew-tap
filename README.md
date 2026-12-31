@@ -29,6 +29,6 @@ brew uninstall --cask kakocloud
 
 ## Current Release
 
-- Version: `0.1.27`
-- Download: https://updates.kakox.net/releases/macos/0.1.27/bab5ac2512516d79d361f15cbbd159469aca814f9fd0734f621d5924c2ef434e/KakoCloud-macos-arm64-0.1.27.dmg
-- SHA-256: `bab5ac2512516d79d361f15cbbd159469aca814f9fd0734f621d5924c2ef434e`
+- Version: `0.1.28`
+- Download: https://updates.kakox.net/releases/macos/0.1.28/f93da4484929367ec193533e7b3881ae616b2504d29ed97a48a2239725987bd0/KakoCloud-macos-arm64-0.1.28.dmg
+- SHA-256: `f93da4484929367ec193533e7b3881ae616b2504d29ed97a48a2239725987bd0`

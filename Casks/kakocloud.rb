@@ -1,8 +1,8 @@
 cask "kakocloud" do
-  version "0.1.27"
-  sha256 "bab5ac2512516d79d361f15cbbd159469aca814f9fd0734f621d5924c2ef434e"
+  version "0.1.28"
+  sha256 "f93da4484929367ec193533e7b3881ae616b2504d29ed97a48a2239725987bd0"
 
-  url "https://updates.kakox.net/releases/macos/0.1.27/bab5ac2512516d79d361f15cbbd159469aca814f9fd0734f621d5924c2ef434e/KakoCloud-macos-arm64-0.1.27.dmg"
+  url "https://updates.kakox.net/releases/macos/0.1.28/f93da4484929367ec193533e7b3881ae616b2504d29ed97a48a2239725987bd0/KakoCloud-macos-arm64-0.1.28.dmg"
   name "KakoCloud"
   desc "KakoCloud desktop proxy client"
   homepage "https://kakocloud.pro"
